@@ -1,0 +1,14 @@
+{
+  "name": "waybill",
+  "version": "0.1.0",
+  "description": "A version-negotiated message protocol for postMessage boundaries: sealed envelopes, capability handshake and explicit migration chains.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
+  "bin": { "waybill": "./src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["postMessage", "protocol", "versioning", "migration", "worker", "zero-dependency"],
+  "license": "MIT",
+  "sideEffects": false
+}
