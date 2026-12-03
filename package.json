@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/waybill",
+  "name": "@zkz-william/waybill",
   "version": "0.1.0",
   "description": "A version-negotiated message protocol for postMessage boundaries: sealed envelopes, capability handshake and explicit migration chains.",
   "type": "module",
