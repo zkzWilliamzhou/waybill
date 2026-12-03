@@ -1,6 +1,6 @@
 # Waybill
 
-> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 0.1.0. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/waybill` is released.
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 0.1.0. Use the GitHub install command below until the scoped package `@zkz-william/waybill` is released.
 
 A version-negotiated message protocol for `postMessage` boundaries. Sealed envelopes carry a type, a
 version, a JSON-safe payload and an id; receivers migrate old payloads through an explicit chain; two
