@@ -1,5 +1,7 @@
 # Waybill
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/waybill` is released.
+
 A version-negotiated message protocol for `postMessage` boundaries. Sealed envelopes carry a type, a
 version, a JSON-safe payload and an id; receivers migrate old payloads through an explicit chain; two
 realms handshake on capabilities before exchanging data.
@@ -9,7 +11,7 @@ Zero dependencies, ESM, Node >= 20, browser-safe library modules (the CLI is Nod
 ## Install
 
 ```sh
-npm install waybill
+npm installNone github:zkzWilliamzhou/waybill
 ```
 
 ## Define a protocol and seal a message
